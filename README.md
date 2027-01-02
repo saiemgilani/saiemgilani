@@ -6,7 +6,7 @@
 
 <p align="center">
   <a href="https://www.saiemgilani.com"><img src="https://img.shields.io/badge/saiemgilani.com-notes%20%C2%B7%20lab%20%C2%B7%20work-c0392b?style=for-the-badge" alt="saiemgilani.com"/></a>
-  <a href="https://bsky.app/profile/saiemgilani.bsky.social"><img src="https://img.shields.io/badge/Bluesky-saiemgilani-0285FF?logo=bluesky&logoColor=white&style=for-the-badge" alt="Bluesky"/></a>
+  <a href="https://bsky.app/profile/saiemgilani.com"><img src="https://img.shields.io/badge/Bluesky-saiemgilani-0285FF?logo=bluesky&logoColor=white&style=for-the-badge" alt="Bluesky"/></a>
   <a href="https://x.com/saiemgilani"><img src="https://img.shields.io/badge/%40saiemgilani-000000?logo=x&logoColor=white&style=for-the-badge" alt="X"/></a>
   <a href="https://www.linkedin.com/in/saiem-gilani/"><img src="https://img.shields.io/badge/LinkedIn-saiem--gilani-white?logo=linkedin&logoColor=white&labelColor=0B66C2&style=for-the-badge" alt="LinkedIn"/></a>
 </p>
@@ -14,7 +14,7 @@
 <p align="center">
   <a href="https://github.com/saiemgilani"><img src="https://img.shields.io/github/followers/saiemgilani?label=Follow&logo=github&logoColor=white&style=for-the-badge" alt="GitHub followers"/></a>
   <a href="https://github.com/saiemgilani?tab=repositories&sort=stargazers"><img src="https://img.shields.io/github/stars/saiemgilani?affiliations=OWNER%2CCOLLABORATOR&label=Stars&logo=github&logoColor=white&style=for-the-badge" alt="GitHub stars"/></a>
-  <a href="https://bsky.app/profile/saiemgilani.bsky.social"><img src="https://img.shields.io/bluesky/followers/saiemgilani.bsky.social?logo=bluesky&label=Bluesky&logoColor=white&style=for-the-badge" alt="Bluesky followers"/></a>
+  <a href="https://bsky.app/profile/saiemgilani.com"><img src="https://img.shields.io/bluesky/followers/saiemgilani.com?logo=bluesky&label=Bluesky&logoColor=white&style=for-the-badge" alt="Bluesky followers"/></a>
   <br/>
   <a href="https://sportsdataverse.r-universe.dev"><img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsportsdataverse%2F.github%2Fmain%2Fstatus%2Fbadges%2Fecosystem%2Fcran-downloads.json&style=for-the-badge" alt="CRAN downloads of the packages I maintain"/></a>
   <a href="https://pepy.tech/projects/sportsdataverse"><img src="https://img.shields.io/pepy/dt/sportsdataverse?label=PyPI%20downloads&logo=python&logoColor=white&color=blue&style=for-the-badge" alt="PyPI downloads"/></a>
